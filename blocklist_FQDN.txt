@@ -6,6 +6,7 @@
 *.mega.co.nz
 *.purestreamer.com
 0222894ms09-secondary.z9.web.core.windows.net
+12321512633.lat
 1lpwxzik.lunza.store
 2in-sharepoint.com
 2ti34h1lzcapw2f3rt8mfs.beer
